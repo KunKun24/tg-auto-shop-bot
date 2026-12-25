@@ -1,0 +1,23 @@
+# telegram BOT开发认准 @sad1881
+.env
+.env.*
+!.env.example
+data/
+logs/
+tests/
+.venv/
+__pycache__/
+*.pyc
+*.db
+*.db-*
+*.log
+*.bak
+*.bak.*
+.git/
+.gitignore
+.dockerignore
+README.md
+docs/
+deploy.py
+deploy/
+install.sh
